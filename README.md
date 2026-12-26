@@ -1,110 +1,113 @@
 # Brocamp-Python
 
-Personal study repository containing topic roadmaps, theory notes, and practical exercises for:
+Personal study repository containing topic roadmaps, theory notes, and practical exercises, organised into numbered sections:
 
-- **Python** — language fundamentals through internals and concurrency
-- **SQL** — SQL fundamentals, database design, optimization, and Python database integration
-- **Django + HTTP + ORM** — HTTP foundations, Django web framework, and Django ORM
-- **Linux** — Unix/Linux theory and practical command-line skills
-
-The goal of this repository is to keep learning material organised in one place, from beginner topics to advanced interview-level concepts.
+| # | Section | Focus |
+|---|---|---|
+| 7 | [Linux](./7.%20Linux/README.md) | Unix/Linux theory, commands, permissions, processes, networking and troubleshooting |
+| 8 | [Python](./8.%20Python/README.md) | Complete Python roadmap from fundamentals to internals and concurrency |
+| 9 | [Django](./9.%20Django/README.md) | HTTP + Django notes, DRF theory and DRF practicals |
+| 10 | [SQL Basics](./10.%20SQL%20Basics/README.md) | SQL fundamentals, queries, functions, grouping, joins and set operations |
+| 11 | [SQL Advanced](./11.%20SQL%20Advanced/README.md) | Subqueries, CTEs, window functions, design, transactions, security and Python + SQL |
+| 12 | [ORM](./12.%20ORM/README.md) | Django models, QuerySets, relationships, optimization and practical checklist |
+| 13 | [Full Domain](./13.%20Full%20Domain/README.md) | Master index and end-to-end study roadmap |
 
 ## Repository Structure
 
 ```text
 Brocamp-Python/
-├── Full Domain/
-│   ├── Python/
-│   │   └── topics.md                 # Complete Python syllabus / checklist
-│   ├── SQL/
-│   │   └── topics.md                 # SQL + Python database roadmap
-│   ├── Django-HTTP-ORM/
-│   │   └── topics.md                 # HTTP, Django and ORM roadmap
-│   └── Linux/
-│       ├── linux_theory.md           # Unix/Linux theory notes
-│       └── linux_practical.md        # Commands and practical scenarios
-├── Module 09/
-│   └── notes.md                      # Django + HTTP study notes
-├── Module 10 and 11/
-│   ├── SQL_Theory_Basic_to_Advanced.md
-│   └── Practicals.md                 # SQL practice questions
-├── Module 14/
-│   ├── theories.md                   # Django REST Framework theory
-│   └── practical.md                  # DRF Function-Based Views practice
+├── 7. Linux/
+│   ├── README.md
+│   ├── linux_theory.md
+│   └── linux_practical.md
+├── 8. Python/
+│   ├── README.md
+│   └── topics.md
+├── 9. Django/
+│   ├── README.md
+│   ├── django_http_notes.md
+│   ├── http_django_roadmap.md
+│   ├── drf_theories.md
+│   └── drf_practical.md
+├── 10. SQL Basics/
+│   ├── README.md
+│   ├── sql_basics_roadmap.md
+│   ├── sql_basics_theory.md
+│   └── sql_basics_practicals.md
+├── 11. SQL Advanced/
+│   ├── README.md
+│   ├── sql_advanced_roadmap.md
+│   ├── sql_advanced_theory.md
+│   └── sql_advanced_practicals.md
+├── 12. ORM/
+│   ├── README.md
+│   ├── orm_topics.md
+│   └── practical_django_orm_checklist.md
+├── 13. Full Domain/
+│   ├── README.md
+│   └── full_domain_roadmap.md
+├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
+## Suggested Learning Order
+
+```text
+7. Linux → 8. Python → 9. Django → 10. SQL Basics → 11. SQL Advanced → 12. ORM → 13. Full Domain
+```
+
+1. **7. Linux** — build the OS and command-line foundation.
+2. **8. Python** — work through the complete Python roadmap and practical checklist.
+3. **9. Django** — learn HTTP, Django, and Django REST Framework.
+4. **10. SQL Basics** — master fundamental SQL and solve Levels 1–8.
+5. **11. SQL Advanced** — advance to subqueries, CTEs, window functions, transactions and Python + SQL (Levels 9–21).
+6. **12. ORM** — learn Django models, QuerySets, relationships and performance, and complete the practical checklist.
+7. **13. Full Domain** — follow the integrated study roadmap and build a full project.
+
 ## How to Use This Repository
 
-1. Start with the **Full Domain** topic checklists and mark topics as you learn them.
-2. Read the theory notes in the module folders.
-3. Solve the practical questions without looking at the solutions first.
-4. Push your own practice code and notes back to this repository.
-
-### Suggested Learning Order
-
-1. Python fundamentals → data types → collections → functions → OOP
-2. Python advanced → decorators → generators → exceptions → files → internals → concurrency
-3. SQL basics → joins → subqueries → CTEs → window functions → indexing → transactions → Python + SQL
-4. HTTP fundamentals → Django basics → models/migrations → ORM → forms → auth → testing/deployment
-5. Linux theory → file system → permissions → processes → networking → shell scripting → troubleshooting
-6. Django REST Framework → APIs → serializers → FBV CRUD → authentication/permissions → testing
+1. Open the section README for an overview of its files.
+2. Read the theory/roadmap files and mark topics as you learn them.
+3. Solve the practical exercises before looking at solutions.
+4. Add your own practice code and notes as you progress.
 
 ## Topics Covered
 
-### Python
+### Linux
+- OS basics, Unix vs Linux, kernel types, user/kernel space, shells, CLI vs GUI, POSIX
+- Filesystem hierarchy, inodes, links, permissions, users, groups, sudo/su, umask
+- Processes, signals, scheduling, exit codes, pipes, redirection, environment variables
+- Memory management, IPC, networking, SSH, SCP, rsync, systemd, cron, logs, security
+- Practical commands, shell scripting and troubleshooting scenarios
 
-- Python fundamentals, data types, operators and control flow
-- Collections: list, tuple, set, frozenset, dictionary
-- Strings, functions, comprehensions, scope and namespaces
-- Object-oriented programming, magic methods, MRO, properties
-- Iterators, generators, decorators, exception handling
-- File handling, context managers, modules and packages
-- Serialization, interning/caching, Python internals and memory management
-- GIL, threading, multiprocessing and concurrency
-- Dates and time, coding and problem-solving practice
+### Python
+- Fundamentals, data types, operators, control flow
+- Collections, strings, functions, comprehensions, scope and namespaces
+- OOP, advanced OOP, magic methods, MRO, properties
+- Iterators, generators, decorators, exceptions, files, context managers
+- Modules, packages, virtual environments, serialization
+- Python internals, memory management, GC, GIL and concurrency
+- Interning, caching, dates and time, coding practice
+
+### Django + HTTP + DRF
+- HTTP requests/responses, methods, headers, status codes, cookies, sessions, caching
+- CSRF, CORS and security basics
+- Django MVT, project structure, lifecycle, URLs, views, templates and forms
+- Admin, authentication, middleware, signals, static/media, caching, testing, deployment
+- WSGI/ASGI, WebSockets
+- DRF: REST principles, JSON, serializers, views, auth, permissions, pagination, testing and FBV practical
 
 ### SQL
+- **Basics:** data types, keys, constraints, SELECT, filtering, functions, GROUP BY/HAVING, joins, UNION/set operations
+- **Advanced:** subqueries, CTEs, window functions, ER design, normalization, views, indexing, optimization, transactions, stored procedures, UDFs, triggers, referential integrity, SQL security and Python + SQL integration
 
-- Database fundamentals, command categories and basic commands
-- Data types, keys and constraints
-- SELECT, filtering, sorting, aggregate/scalar/date functions
-- GROUP BY, HAVING, joins, set operations
-- Subqueries, CTEs and window functions
-- Database design, ER diagrams and normalization
-- Views, indexing, query optimization and transactions
-- Stored procedures, functions, triggers and referential integrity
-- SQL security and Python database connectivity (psycopg, sqlite3, MySQL)
-- CRUD, parameterized queries, transactions, connection pooling and projects
-
-### Django + HTTP + ORM
-
-- HTTP requests, responses, methods, headers, status codes
-- Cookies, sessions, caching, CSRF, CORS and security
-- Django architecture, project structure and request-response lifecycle
-- URLs, views, templates, forms and ModelForms
-- Models, field types, Meta options and migrations
-- ORM QuerySets, CRUD, lookups, Q/F objects and relationships
-- select_related vs prefetch_related and the N+1 problem
-- Aggregation, annotation, transforms, expressions and advanced ORM
-- Transactions, select_for_update and ORM performance
-- Django admin, authentication, signals, middleware and testing
-- Static/media files, configuration and deployment basics
-- Django REST Framework: APIs, serializers, FBVs and permissions
-
-### Linux
-
-- OS basics, Unix vs Linux, kernel types and Linux distributions
-- Shells, terminals, CLI vs GUI and POSIX
-- Filesystem hierarchy, inodes, links and permissions
-- Users, groups, sudo/su and least privilege
-- Processes, signals, scheduling, exit codes and jobs
-- Memory management, virtual memory, paging and swap
-- IPC: pipes, shared memory, message queues, semaphores and sockets
-- Networking: IP, MAC, ports, TCP/UDP, DNS, SSH, SCP, rsync
-- systemd, services, cron, logs, package managers and boot process
-- Practical commands, shell scripting and troubleshooting scenarios
+### ORM
+- Django models, fields, Meta, migrations
+- QuerySets, CRUD, lookups, `Q()`/`F()`, relationships
+- `select_related()` vs `prefetch_related()`, N+1 problem
+- Values, aggregation, annotation, ordering, transforms, expressions
+- Advanced ORM, raw SQL, transactions, concurrency and performance
 
 ## License
 
