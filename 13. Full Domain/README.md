@@ -12,9 +12,9 @@ Master index for the complete repository. This section connects all numbered sec
 
 | # | Section | Focus | Enter |
 |---|---|---|---|
-| 7 | Linux | Unix/Linux theory, commands, permissions, processes, networking and troubleshooting | [7. Linux](../7.%20Linux/README.md) |
-| 8 | Python | Complete Python roadmap from fundamentals to internals and concurrency | [8. Python](../8.%20Python/README.md) |
-| 9 | Django | HTTP + Django notes, roadmap, DRF theory and DRF practical | [9. Django](../9.%20Django/README.md) |
+| 7 | Linux | Unix/Linux theory, commands, permissions, processes, networking and troubleshooting | [7. Linux](../07.%20Linux/README.md) |
+| 8 | Python | Complete Python roadmap from fundamentals to internals and concurrency | [8. Python](../08.%20Python/README.md) |
+| 9 | Django | HTTP + Django notes, roadmap, DRF theory and DRF practical | [9. Django](../09.%20Django/README.md) |
 | 10 | SQL Basics | SQL fundamentals, filters, functions, grouping, joins and set operations | [10. SQL Basics](../10.%20SQL%20Basics/README.md) |
 | 11 | SQL Advanced | Subqueries, CTEs, window functions, design, transactions, security and Python + SQL | [11. SQL Advanced](../11.%20SQL%20Advanced/README.md) |
 | 12 | ORM | Django models, QuerySets, lookups, relationships, optimization and practical checklist | [12. ORM](../12.%20ORM/README.md) |
@@ -26,13 +26,13 @@ All original notes and practicals are preserved in the numbered sections. SQL ma
 
 | Original location | Current location |
 |---|---|
-| `Full Domain/Linux/linux_theory.md` | `7. Linux/linux_theory.md` |
-| `Full Domain/Linux/linux_practical.md` | `7. Linux/linux_practical.md` |
-| `Full Domain/Python/topics.md` | `8. Python/topics.md` |
-| `Module 09/notes.md` | `9. Django/django_http_notes.md` |
-| `Module 14/theories.md` | `9. Django/drf_theories.md` |
-| `Module 14/practical.md` | `9. Django/drf_practical.md` |
-| `Full Domain/Django-HTTP-ORM/topics.md` — Parts A & B (HTTP + Django) | `9. Django/http_django_roadmap.md` |
+| `Full Domain/Linux/linux_theory.md` | `07. Linux/linux_theory.md` |
+| `Full Domain/Linux/linux_practical.md` | `07. Linux/linux_practical.md` |
+| `Full Domain/Python/topics.md` | `08. Python/topics.md` |
+| `Module 09/notes.md` | `09. Django/django_http_notes.md` |
+| `Module 14/theories.md` | `09. Django/drf_theories.md` |
+| `Module 14/practical.md` | `09. Django/drf_practical.md` |
+| `Full Domain/Django-HTTP-ORM/topics.md` — Parts A & B (HTTP + Django) | `09. Django/http_django_roadmap.md` |
 | `Full Domain/Django-HTTP-ORM/topics.md` — Part C (Models & ORM) | `12. ORM/orm_topics.md` |
 | `Full Domain/Django-HTTP-ORM/topics.md` — Part D (Practical checklist) | `12. ORM/practical_django_orm_checklist.md` |
 | `Full Domain/SQL/topics.md` — Sections 1–8 | `10. SQL Basics/sql_basics_roadmap.md` |

@@ -11,7 +11,7 @@ Django ORM roadmap and practical checklist.
 
 ## Related Section
 
-- Django/HTTP notes and DRF material are in [9. Django](../9.%20Django/README.md).
+- Django/HTTP notes and DRF material are in [9. Django](../09.%20Django/README.md).
 
 ## Suggested Order
 

@@ -23,4 +23,4 @@ Django, HTTP and Django REST Framework (DRF) notes and practicals.
 4. `drf_practical.md`
 5. Continue with [12. ORM](../12.%20ORM/README.md).
 
-Previous: [8. Python](../8.%20Python/README.md) · Next: [10. SQL Basics](../10.%20SQL%20Basics/README.md)
+Previous: [8. Python](../08.%20Python/README.md) · Next: [10. SQL Basics](../10.%20SQL%20Basics/README.md)

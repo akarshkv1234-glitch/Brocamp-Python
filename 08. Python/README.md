@@ -15,4 +15,4 @@ Complete Python theory and practical roadmap.
 3. Study iteration, exceptions, files, modules and serialization.
 4. Finish with internals, GIL/concurrency, interning/caching and coding practice.
 
-Previous: [7. Linux](../7.%20Linux/README.md) · Next: [9. Django](../9.%20Django/README.md)
+Previous: [7. Linux](../07.%20Linux/README.md) · Next: [9. Django](../09.%20Django/README.md)

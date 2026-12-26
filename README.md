@@ -4,9 +4,9 @@ Personal study repository containing topic roadmaps, theory notes, and practical
 
 | # | Section | Focus |
 |---|---|---|
-| 7 | [Linux](./7.%20Linux/README.md) | Unix/Linux theory, commands, permissions, processes, networking and troubleshooting |
-| 8 | [Python](./8.%20Python/README.md) | Complete Python roadmap from fundamentals to internals and concurrency |
-| 9 | [Django](./9.%20Django/README.md) | HTTP + Django notes, DRF theory and DRF practicals |
+| 7 | [Linux](./07.%20Linux/README.md) | Unix/Linux theory, commands, permissions, processes, networking and troubleshooting |
+| 8 | [Python](./08.%20Python/README.md) | Complete Python roadmap from fundamentals to internals and concurrency |
+| 9 | [Django](./09.%20Django/README.md) | HTTP + Django notes, DRF theory and DRF practicals |
 | 10 | [SQL Basics](./10.%20SQL%20Basics/README.md) | SQL fundamentals, queries, functions, grouping, joins and set operations |
 | 11 | [SQL Advanced](./11.%20SQL%20Advanced/README.md) | Subqueries, CTEs, window functions, design, transactions, security and Python + SQL |
 | 12 | [ORM](./12.%20ORM/README.md) | Django models, QuerySets, relationships, optimization and practical checklist |
@@ -16,14 +16,14 @@ Personal study repository containing topic roadmaps, theory notes, and practical
 
 ```text
 Brocamp-Python/
-├── 7. Linux/
+├── 07. Linux/
 │   ├── README.md
 │   ├── linux_theory.md
 │   └── linux_practical.md
-├── 8. Python/
+├── 08. Python/
 │   ├── README.md
 │   └── topics.md
-├── 9. Django/
+├── 09. Django/
 │   ├── README.md
 │   ├── django_http_notes.md
 │   ├── http_django_roadmap.md

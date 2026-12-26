@@ -10,7 +10,7 @@ This roadmap brings together every numbered section of the repository into one e
 
 ## Phase 1 — Linux Foundations (Section 7)
 
-**Folder:** [7. Linux](../7.%20Linux/README.md)
+**Folder:** [7. Linux](../07.%20Linux/README.md)
 
 - Operating system basics, Unix vs Linux, distributions and kernel types
 - User space vs kernel space, shells, terminal, CLI vs GUI
@@ -29,7 +29,7 @@ This roadmap brings together every numbered section of the repository into one e
 
 ## Phase 2 — Python Programming (Section 8)
 
-**Folder:** [8. Python](../8.%20Python/README.md)
+**Folder:** [8. Python](../08.%20Python/README.md)
 
 1. Python fundamentals — syntax, variables, objects, identity, type annotations
 2. Data types — numeric, sequence, set, mapping, binary, `None`; mutability and hashing
@@ -52,7 +52,7 @@ This roadmap brings together every numbered section of the repository into one e
 
 ## Phase 3 — Django & HTTP (Section 9)
 
-**Folder:** [9. Django](../9.%20Django/README.md)
+**Folder:** [9. Django](../09.%20Django/README.md)
 
 1. HTTP fundamentals — methods, safe/idempotent methods, requests, responses, status codes and headers
 2. Cookies, sessions, browser storage and HTTP caching
@@ -152,9 +152,9 @@ Use this section as the final revision hub:
 
 | Area | Theory | Roadmap / Checklist | Practicals |
 |---|---|---|---|
-| Linux | `7. Linux/linux_theory.md` | `7. Linux/README.md` | `7. Linux/linux_practical.md` |
-| Python | `8. Python/topics.md` | `8. Python/topics.md` | Practical section inside `8. Python/topics.md` |
-| Django | `9. Django/django_http_notes.md`, `9. Django/drf_theories.md` | `9. Django/http_django_roadmap.md` | `9. Django/drf_practical.md` |
+| Linux | `07. Linux/linux_theory.md` | `07. Linux/README.md` | `07. Linux/linux_practical.md` |
+| Python | `08. Python/topics.md` | `08. Python/topics.md` | Practical section inside `08. Python/topics.md` |
+| Django | `09. Django/django_http_notes.md`, `09. Django/drf_theories.md` | `09. Django/http_django_roadmap.md` | `09. Django/drf_practical.md` |
 | SQL Basics | `10. SQL Basics/sql_basics_theory.md` | `10. SQL Basics/sql_basics_roadmap.md` | `10. SQL Basics/sql_basics_practicals.md` |
 | SQL Advanced | `11. SQL Advanced/sql_advanced_theory.md` | `11. SQL Advanced/sql_advanced_roadmap.md` | `11. SQL Advanced/sql_advanced_practicals.md` |
 | ORM | `12. ORM/orm_topics.md` | `12. ORM/orm_topics.md` | `12. ORM/practical_django_orm_checklist.md` |

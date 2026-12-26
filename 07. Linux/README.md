@@ -15,4 +15,4 @@ Unix/Linux theory foundations and practical command-line reference.
 2. Practise the commands in `linux_practical.md` section by section.
 3. Work through the troubleshooting scenarios at the end of the practical file.
 
-Next: [8. Python](../8.%20Python/README.md)
+Next: [8. Python](../08.%20Python/README.md)
