@@ -4,47 +4,40 @@ Personal study repository containing topic roadmaps, theory notes, and practical
 
 | # | Section | Focus |
 |---|---|---|
-| 7 | [Linux](./07.%20Linux/README.md) | Unix/Linux theory, commands, permissions, processes, networking and troubleshooting |
-| 8 | [Python](./08.%20Python/README.md) | Complete Python roadmap from fundamentals to internals and concurrency |
-| 9 | [Django](./09.%20Django/README.md) | HTTP + Django notes, DRF theory and DRF practicals |
-| 10 | [SQL Basics](./10.%20SQL%20Basics/README.md) | SQL fundamentals, queries, functions, grouping, joins and set operations |
-| 11 | [SQL Advanced](./11.%20SQL%20Advanced/README.md) | Subqueries, CTEs, window functions, design, transactions, security and Python + SQL |
-| 12 | [ORM](./12.%20ORM/README.md) | Django models, QuerySets, relationships, optimization and practical checklist |
-| 13 | [Full Domain](./13.%20Full%20Domain/README.md) | Master index and end-to-end study roadmap |
+| 7 | [Linux](./07.%20Linux/linux_theory.md) | Unix/Linux theory, commands, permissions, processes, networking and troubleshooting |
+| 8 | [Python](./08.%20Python/topics.md) | Complete Python roadmap from fundamentals to internals and concurrency |
+| 9 | [Django](./09.%20Django/http_django_roadmap.md) | HTTP + Django notes, DRF theory and DRF practicals |
+| 10 | [SQL Basics](./10.%20SQL%20Basics/sql_basics_roadmap.md) | SQL fundamentals, queries, functions, grouping, joins and set operations |
+| 11 | [SQL Advanced](./11.%20SQL%20Advanced/sql_advanced_roadmap.md) | Subqueries, CTEs, window functions, design, transactions, security and Python + SQL |
+| 12 | [ORM](./12.%20ORM/orm_topics.md) | Django models, QuerySets, relationships, optimization and practical checklist |
+| 13 | [Full Domain](./13.%20Full%20Domain/full_domain_roadmap.md) | End-to-end study roadmap across all sections |
 
 ## Repository Structure
 
 ```text
 Brocamp-Python/
 ├── 07. Linux/
-│   ├── README.md
 │   ├── linux_theory.md
 │   └── linux_practical.md
 ├── 08. Python/
-│   ├── README.md
 │   └── topics.md
 ├── 09. Django/
-│   ├── README.md
 │   ├── django_http_notes.md
 │   ├── http_django_roadmap.md
 │   ├── drf_theories.md
 │   └── drf_practical.md
 ├── 10. SQL Basics/
-│   ├── README.md
 │   ├── sql_basics_roadmap.md
 │   ├── sql_basics_theory.md
 │   └── sql_basics_practicals.md
 ├── 11. SQL Advanced/
-│   ├── README.md
 │   ├── sql_advanced_roadmap.md
 │   ├── sql_advanced_theory.md
 │   └── sql_advanced_practicals.md
 ├── 12. ORM/
-│   ├── README.md
 │   ├── orm_topics.md
 │   └── practical_django_orm_checklist.md
 ├── 13. Full Domain/
-│   ├── README.md
 │   └── full_domain_roadmap.md
 ├── .gitignore
 ├── LICENSE
@@ -67,7 +60,7 @@ Brocamp-Python/
 
 ## How to Use This Repository
 
-1. Open the section README for an overview of its files.
+1. Open the numbered section folder for the notes and practicals.
 2. Read the theory/roadmap files and mark topics as you learn them.
 3. Solve the practical exercises before looking at solutions.
 4. Add your own practice code and notes as you progress.
